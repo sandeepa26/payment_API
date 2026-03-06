@@ -2,3 +2,9 @@
 20:42:30.705 [ApplicationImpl pooled thread 45] INFO  com.browserstack.utils.Helpers - null
 20:45:34.717 [ApplicationImpl pooled thread 46] INFO  c.b.l.BrowserStackRunExtension - application
 20:45:34.717 [ApplicationImpl pooled thread 46] INFO  com.browserstack.utils.Helpers - null
+22:27:35.103 [ApplicationImpl pooled thread 128] INFO  c.b.l.BrowserStackRunExtension - application
+22:27:35.103 [ApplicationImpl pooled thread 128] INFO  com.browserstack.utils.Helpers - null
+08:38:44.791 [ApplicationImpl pooled thread 114] INFO  c.b.l.BrowserStackRunExtension - application
+08:38:44.793 [ApplicationImpl pooled thread 114] INFO  com.browserstack.utils.Helpers - null
+08:46:00.040 [ApplicationImpl pooled thread 133] INFO  c.b.l.BrowserStackRunExtension - application
+08:46:00.040 [ApplicationImpl pooled thread 133] INFO  com.browserstack.utils.Helpers - null

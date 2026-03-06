@@ -59,6 +59,7 @@ public class Account {
     public String getOwnerName(){
         return ownerName;
     }
+    public void setOwnerName(String ownerName) { this.ownerName = ownerName; }
 
     public String getEmail(){
         return email;
